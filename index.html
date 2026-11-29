@@ -895,13 +895,18 @@
           <div class="text-xs font-semibold">Từ điển offline trên máy</div>
           <div id="offline-dict-stats" class="text-[11px] truncate" style="color: var(--text-muted);">Đã tích hợp từ điển cốt lõi</div>
         </div>
-        <label class="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold cursor-pointer shrink-0 transition active:scale-95" style="background-color: var(--accent-soft); color: var(--accent);">
-          + Nạp .txt
-          <input type="file" id="import-dict-txt-input" accept=".txt,text/plain" class="hidden" />
-        </label>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="sync-github-dict-btn" class="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold cursor-pointer border transition active:scale-95" style="border-color: var(--border-strong); color: var(--text);" title="Tải lại 2 file từ điển từ GitHub">
+            ↻ GitHub
+          </button>
+          <label class="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold cursor-pointer transition active:scale-95" style="background-color: var(--accent-soft); color: var(--accent);">
+            + Nạp .txt
+            <input type="file" id="import-dict-txt-input" accept=".txt,text/plain" class="hidden" />
+          </label>
+        </div>
       </div>
       <p class="text-[10.5px] leading-relaxed" style="color: var(--text-muted);">
-        Hỗ trợ nạp thêm file <code>VietPhrase.txt</code> hoặc <code>ChinesePhienAmWords.txt</code> (định dạng <code>Hán=Việt</code>) lưu vĩnh viễn trên máy để tăng độ phủ từ vựng.
+        Tự động tải <code>ChinesePhienAmWords.txt</code> &amp; <code>VietPhrase.txt</code> từ GitHub (<code>kittokatto8888/tuoctuocdocsach</code>) và lưu vĩnh viễn vào máy. Vẫn hỗ trợ nạp thêm <code>.txt</code> thủ công.
       </p>
     </div>
 
@@ -1371,8 +1376,8 @@
         {
           id: 'tienhiep',
           name: 'Tiên hiệp · huyền huyễn',
-          desc: 'Tu tiên, tu chân, huyền huyễn: cảnh giới, công pháp, đan dược, pháp bảo, tông môn...',
-          raw: '练气:Luyện Khí|炼气:Luyện Khí|筑基:Trúc Cơ|金丹:Kim Đan|结丹:Kết Đan|元婴:Nguyên Anh|化神:Hoá Thần|炼虚:Luyện Hư|合体期:Hợp Thể kỳ|合体:Hợp Thể|大乘:Đại Thừa|渡劫:Độ Kiếp|真仙:Chân Tiên|金仙:Kim Tiên|大罗金仙:Đại La Kim Tiên|准圣:Chuẩn Thánh|圣人:Thánh Nhân|散仙:Tán Tiên|地仙:Địa Tiên|天仙:Thiên Tiên|仙尊:Tiên Tôn|仙帝:Tiên Đế|道祖:Đạo Tổ|初期:sơ kỳ|中期:trung kỳ|后期:hậu kỳ|大圆满:đại viên mãn|巅峰:đỉnh phong|半步:bán bộ|修仙:tu tiên|修真:tu chân|修士:tu sĩ|修真界:Tu Chân Giới|仙界:Tiên Giới|魔界:Ma Giới|妖界:Yêu Giới|冥界:Minh Giới|灵界:Linh Giới|凡界:Phàm Giới|灵根:linh căn|天灵根:Thiên linh căn|变异灵根:Biến dị linh căn|废灵根:Phế linh căn|灵脉:linh mạch|灵气:linh khí|仙气:tiên khí|魔气:ma khí|妖气:yêu khí|灵石:linh thạch|下品灵石:hạ phẩm linh thạch|中品灵石:trung phẩm linh thạch|上品灵石:thượng phẩm linh thạch|极品灵石:cực phẩm linh thạch|灵泉:linh tuyền|灵草:linh thảo|天材地宝:thiên tài địa bảo|丹药:đan dược|筑基丹:Trúc Cơ Đan|聚气丹:Tụ Khí Đan|回春丹:Hồi Xuân Đan|洗髓丹:Tẩy Tủy Đan|丹炉:lò luyện đan|炼丹师:luyện đan sư|炼器师:luyện khí sư|阵法师:trận pháp sư|符箓师:phù lục sư|法宝:pháp bảo|灵器:linh khí|法器:pháp khí|仙器:tiên khí|神器:thần khí|本命法宝:bản mệnh pháp bảo|飞剑:phi kiếm|储物袋:túi trữ vật|储物戒:nhẫn trữ vật|纳戒:nạp giới|空间戒:nhẫn không gian|传音符:phù truyền âm|传送阵:trận truyền tống|护宗大阵:đại trận hộ tông|阵法:trận pháp|禁制:cấm chế|功法:công pháp|秘术:bí thuật|神通:thần thông|法术:pháp thuật|御剑飞行:ngự kiếm phi hành|神识:thần thức|元神:nguyên thần|道心:đạo tâm|心魔:tâm ma|天劫:thiên kiếp|雷劫:lôi kiếp|飞升:phi thăng|夺舍:đoạt xá|兵解:binh giải|轮回:luân hồi|因果:nhân quả|气运:khí vận|机缘:cơ duyên|秘境:bí cảnh|洞府:động phủ|遗迹:di tích|宗门:tông môn|仙门:tiên môn|内门弟子:nội môn đệ tử|外门弟子:ngoại môn đệ tử|亲传弟子:đệ tử thân truyền|核心弟子:đệ tử hạch tâm|杂役弟子:đệ tử tạp dịch|宗主:Tông chủ|峰主:Phong chủ|太上长老:Thái Thượng Trưởng Lão|执事:Chấp sự|师尊:Sư tôn|师父:Sư phụ|大师兄:Đại sư huynh|二师兄:Nhị sư huynh|小师妹:Tiểu sư muội|师弟:Sư đệ|师姐:Sư tỷ|道友:đạo hữu|仙子:tiên tử|妖兽:yêu thú|灵兽:linh thú|神兽:thần thú|契约兽:linh thú khế ước|化形:hóa hình|宗门大比:Tông Môn Đại Tỷ|演武场:Diễn Võ Trường|藏宝阁:Tàng Bảo Các|藏经阁:Tàng Kinh Các'
+          desc: 'Tu tiên, tu chân, huyền huyễn, đấu khí: cảnh giới, công pháp, đan dược, pháp bảo, tông môn, thuật ngữ truyện mạng...',
+          raw: '练气:Luyện Khí|炼气:Luyện Khí|筑基:Trúc Cơ|金丹:Kim Đan|结丹:Kết Đan|元婴:Nguyên Anh|化神:Hoá Thần|炼虚:Luyện Hư|合体期:Hợp Thể kỳ|大乘:Đại Thừa|渡劫:Độ Kiếp|真仙:Chân Tiên|金仙:Kim Tiên|大罗金仙:Đại La Kim Tiên|地仙:Địa Tiên|天仙:Thiên Tiên|散仙:Tán Tiên|仙帝:Tiên Đế|先天境:cảnh giới Tiên Thiên|斗之气:Đấu Chi Khí|斗者:Đấu Giả|斗师:Đấu Sư|大斗师:Đại Đấu Sư|斗灵:Đấu Linh|斗王:Đấu Vương|斗皇:Đấu Hoàng|斗宗:Đấu Tông|斗尊:Đấu Tôn|斗圣:Đấu Thánh|斗帝:Đấu Đế|大圆满:Đại Viên Mãn|初期:sơ kỳ|中期:trung kỳ|后期:hậu kỳ|巅峰:đỉnh phong|瓶颈:bình cảnh|修为:tu vi|飞升:phi thăng|灵根:linh căn|天灵根:thiên linh căn|杂灵根:tạp linh căn|丹田:đan điền|经脉:kinh mạch|气海:khí hải|识海:thức hải|大周天:đại chu thiên|神识:thần thức|神魂:thần hồn|元神:nguyên thần|肉身:nhục thân|灵气:linh khí|灵力:linh lực|真元:chân nguyên|法力:pháp lực|斗气:đấu khí|妖气:yêu khí|魔气:ma khí|天劫:thiên kiếp|雷劫:lôi kiếp|心魔:tâm ma|道心:đạo tâm|道基:đạo cơ|天道:Thiên Đạo|大道:đại đạo|悟道:ngộ đạo|顿悟:đốn ngộ|闭关:bế quan|出关:xuất quan|打坐:đả toạ|寿元:thọ nguyên|夺舍:đoạt xá|气运:khí vận|机缘:cơ duyên|传承:truyền thừa|天地异象:thiên địa dị tượng|羽化:vũ hoá|陨落:vẫn lạc|身死道消:thân tử đạo tiêu|道侣:đạo lữ|双修:song tu|功法:công pháp|心法:tâm pháp|秘法:bí pháp|禁术:cấm thuật|神通:thần thông|法术:pháp thuật|剑意:kiếm ý|御剑:ngự kiếm|御剑飞行:ngự kiếm phi hành|炼丹:luyện đan|炼器:luyện khí|炼体:luyện thể|丹火:đan hoả|异火:dị hoả|三昧真火:Tam Muội Chân Hoả|法宝:pháp bảo|本命法宝:bản mệnh pháp bảo|法器:pháp khí|仙器:tiên khí|飞剑:phi kiếm|灵石:linh thạch|下品灵石:hạ phẩm linh thạch|中品灵石:trung phẩm linh thạch|上品灵石:thượng phẩm linh thạch|丹药:đan dược|筑基丹:Trúc Cơ đan|丹炉:đan lô|天材地宝:thiên tài địa bảo|灵药:linh dược|妖丹:yêu đan|符箓:phù lục|玉简:ngọc giản|储物袋:túi trữ vật|储物戒指:nhẫn trữ vật|纳戒:nạp giới|空间戒指:nhẫn không gian|阵法:trận pháp|阵眼:trận nhãn|护山大阵:hộ sơn đại trận|传送阵:truyền tống trận|禁制:cấm chế|灵兽:linh thú|妖兽:yêu thú|魔兽:ma thú|宗门:tông môn|仙门:tiên môn|内门:nội môn|外门:ngoại môn|核心弟子:đệ tử hạch tâm|真传弟子:đệ tử chân truyền|亲传弟子:đệ tử thân truyền|内门弟子:đệ tử nội môn|外门弟子:đệ tử ngoại môn|洞府:động phủ|秘境:bí cảnh|禁地:cấm địa|坊市:phường thị|藏经阁:Tàng Kinh Các|仙界:Tiên giới|凡间:phàm gian|魔界:Ma giới|修真界:giới tu chân|修仙界:giới tu tiên|位面:vị diện|试炼:thí luyện|掌门:chưởng môn|宗主:tông chủ|长老:trưởng lão|太上长老:thái thượng trưởng lão|师尊:sư tôn|师祖:sư tổ|老祖:lão tổ|师兄:sư huynh|大师兄:đại sư huynh|师姐:sư tỷ|师弟:sư đệ|师妹:sư muội|师叔:sư thúc|师伯:sư bá|道友:đạo hữu|前辈:tiền bối|晚辈:vãn bối|贫道:bần đạo|本座:bổn toạ|真人:chân nhân|仙子:tiên tử|圣女:thánh nữ|天骄:thiên kiêu|散修:tán tu|修士:tu sĩ|凡人:phàm nhân|大能:đại năng|强者:cường giả|老怪:lão quái|炼丹师:luyện đan sư|炼器师:luyện khí sư|阵法师:trận pháp sư|剑修:kiếm tu|体修:thể tu|魔修:ma tu|人族:Nhân tộc|妖族:Yêu tộc|魔族:Ma tộc|废物:phế vật|妖孽:yêu nghiệt|逆天:nghịch thiên|金手指:bàn tay vàng|主角光环:hào quang nhân vật chính|炮灰:pháo hôi|扮猪吃老虎:giả heo ăn thịt hổ|打脸:vả mặt|装逼:làm màu|退婚:từ hôn|蝼蚁:sâu kiến|越级挑战:khiêu chiến vượt cấp|重生:trọng sinh|穿越:xuyên qua|合体:Hợp Thể|准圣:Chuẩn Thánh|圣人:Thánh Nhân|仙尊:Tiên Tôn|道祖:Đạo Tổ|半步:bán bộ|修仙:tu tiên|修真:tu chân|妖界:Yêu Giới|冥界:Minh Giới|灵界:Linh Giới|凡界:Phàm Giới|变异灵根:Biến dị linh căn|废灵根:Phế linh căn|灵脉:linh mạch|仙气:tiên khí|极品灵石:cực phẩm linh thạch|灵泉:linh tuyền|灵草:linh thảo|聚气丹:Tụ Khí Đan|回春丹:Hồi Xuân Đan|洗髓丹:Tẩy Tủy Đan|符箓师:phù lục sư|灵器:linh khí|神器:thần khí|储物戒:nhẫn trữ vật|空间戒:nhẫn không gian|传音符:phù truyền âm|护宗大阵:đại trận hộ tông|秘术:bí thuật|兵解:binh giải|轮回:luân hồi|因果:nhân quả|遗迹:di tích|杂役弟子:đệ tử tạp dịch|峰主:Phong chủ|执事:Chấp sự|师父:Sư phụ|二师兄:Nhị sư huynh|小师妹:Tiểu sư muội|神兽:thần thú|契约兽:linh thú khế ước|化形:hóa hình|宗门大比:Tông Môn Đại Tỷ|演武场:Diễn Võ Trường|藏宝阁:Tàng Bảo Các'
         }
       ].map(pack => {
         const map = parseDictString(pack.raw, '|', ':');
@@ -2010,6 +2015,123 @@
         el.textContent = `${hvTotal.toLocaleString('vi-VN')} âm Hán-Việt · ${vpTotal.toLocaleString('vi-VN')} cụm từ`;
       }
 
+      const GITHUB_DICT_REPO = 'kittokatto8888/tuoctuocdocsach';
+      const REMOTE_DICT_SOURCES = {
+        hanviet: [
+          './ChinesePhienAmWords.txt',
+          `https://cdn.jsdelivr.net/gh/${GITHUB_DICT_REPO}@main/ChinesePhienAmWords.txt`,
+          `https://cdn.jsdelivr.net/gh/${GITHUB_DICT_REPO}@master/ChinesePhienAmWords.txt`,
+          `https://raw.githubusercontent.com/${GITHUB_DICT_REPO}/main/ChinesePhienAmWords.txt`,
+          `https://raw.githubusercontent.com/${GITHUB_DICT_REPO}/master/ChinesePhienAmWords.txt`
+        ],
+        vietphrase: [
+          './VietPhrase.txt',
+          `https://cdn.jsdelivr.net/gh/${GITHUB_DICT_REPO}@main/VietPhrase.txt`,
+          `https://cdn.jsdelivr.net/gh/${GITHUB_DICT_REPO}@master/VietPhrase.txt`,
+          `https://raw.githubusercontent.com/${GITHUB_DICT_REPO}/main/VietPhrase.txt`,
+          `https://raw.githubusercontent.com/${GITHUB_DICT_REPO}/master/VietPhrase.txt`
+        ]
+      };
+
+      async function fetchDictTextFromUrls(urls) {
+        for (const url of urls) {
+          try {
+            const resp = await fetch(url, { cache: 'no-cache' });
+            if (!resp.ok) continue;
+            const buf = await resp.arrayBuffer();
+            let text = '';
+            try {
+              text = new TextDecoder('utf-8', { fatal: true }).decode(buf);
+            } catch {
+              text = new TextDecoder('gb18030').decode(buf);
+            }
+            const trimmed = text.trim();
+            // Reject SPA HTML 404 fallback pages
+            if (!trimmed || trimmed.startsWith('<!') || trimmed.startsWith('<html') || !trimmed.includes('=')) {
+              continue;
+            }
+            return text;
+          } catch {
+            // Try next fallback URL
+          }
+        }
+        return null;
+      }
+
+      function parseRemoteDictText(text, singleOnly = false) {
+        const entries = [];
+        for (const raw of text.split(/\r?\n/)) {
+          const line = raw.trim();
+          if (!line || line.startsWith('#') || line.startsWith('//')) continue;
+          const eq = line.indexOf('=');
+          if (eq <= 0) continue;
+          const zh = line.slice(0, eq).trim();
+          const vi = line.slice(eq + 1).trim().split('/')[0].trim();
+          if (!zh || !vi) continue;
+          if (singleOnly && Array.from(zh).length !== 1) continue;
+          entries.push([zh, vi]);
+        }
+        return entries;
+      }
+
+      let isSyncingGithubDict = false;
+      async function syncDictionariesFromGitHub(force = false) {
+        if (isSyncingGithubDict) return;
+        isSyncingGithubDict = true;
+        const statEl = $('offline-dict-stats');
+        const syncBtn = $('sync-github-dict-btn');
+        if (syncBtn) { syncBtn.disabled = true; syncBtn.textContent = '⏳...'; }
+
+        try {
+          let updated = false;
+
+          if (force || OfflineDict.hanVietCustom.size === 0) {
+            if (statEl) statEl.textContent = 'Đang tải Hán-Việt từ GitHub...';
+            const hvText = await fetchDictTextFromUrls(REMOTE_DICT_SOURCES.hanviet);
+            if (hvText) {
+              const hvEntries = parseRemoteDictText(hvText, true);
+              if (hvEntries.length > 0) {
+                OfflineDict.hanVietCustom = new Map(hvEntries);
+                await DB.saveDictionary('hanviet', hvEntries);
+                updated = true;
+              }
+            }
+          }
+
+          if (force || OfflineDict.vpCustom.size === 0) {
+            if (statEl) statEl.textContent = 'Đang tải VietPhrase từ GitHub...';
+            const vpText = await fetchDictTextFromUrls(REMOTE_DICT_SOURCES.vietphrase);
+            if (vpText) {
+              const vpEntries = parseRemoteDictText(vpText, false);
+              if (vpEntries.length > 0) {
+                OfflineDict.vpCustom = new Map(vpEntries);
+                await DB.saveDictionary('vietphrase', vpEntries);
+                updated = true;
+              }
+            }
+          }
+
+          OfflineDict.recalcMaxLen();
+          updateOfflineDictStatsUI();
+
+          if (updated) {
+            showToast('Đã đồng bộ từ điển từ GitHub vào máy!');
+            if (state.currentBook && state.settings.showTranslation) {
+              await renderCurrentChapter(false);
+            }
+          } else if (force) {
+            showToast('Không tải được file từ GitHub — hãy kiểm tra tên file & repo ở chế độ Public', 4000);
+          }
+        } catch (err) {
+          console.error('Lỗi đồng bộ từ điển GitHub:', err);
+          updateOfflineDictStatsUI();
+          if (force) showToast('Lỗi kết nối GitHub khi tải từ điển');
+        } finally {
+          isSyncingGithubDict = false;
+          if (syncBtn) { syncBtn.disabled = false; syncBtn.textContent = '↻ GitHub'; }
+        }
+      }
+
       async function loadCustomDictionaries() {
         try {
           const hv = await DB.getDictionary('hanviet');
@@ -2022,6 +2144,11 @@
           }
           OfflineDict.recalcMaxLen();
           updateOfflineDictStatsUI();
+
+          // Tự động tải ngầm từ GitHub nếu máy mới chưa có cache trong IndexedDB
+          if (OfflineDict.hanVietCustom.size === 0 || OfflineDict.vpCustom.size === 0) {
+            syncDictionariesFromGitHub(false);
+          }
         } catch (err) {
           console.error('Lỗi tải từ điển offline:', err);
         }
@@ -2526,7 +2653,11 @@
         // 4. Addressing Pairs (Global + Book)
         const pronouns = [...(g.pronouns || []), ...(book?.pronouns || [])].filter(p => p.active !== false && p.speaker && p.listener);
 
-        return { pnMap, phraseMap, genreMap, pronouns, maxPnLen, maxPhraseLen, maxGenreLen };
+        const enabledGenreNames = Array.from(enabledGenreIds)
+          .map(gid => GENRE_PACK_BY_ID.get(gid)?.name)
+          .filter(Boolean);
+
+        return { pnMap, phraseMap, genreMap, pronouns, enabledGenreNames, maxPnLen, maxPhraseLen, maxGenreLen };
       }
 
       async function renderCurrentChapter(resetScroll = false) {
@@ -2796,10 +2927,13 @@
             }).map(pr => `- ${pr.speaker} nói với ${pr.listener}: tự xưng "${pr.self || '...'}", gọi "${pr.call || '...'}"${pr.note ? ` (${pr.note})` : ''}`);
 
             const extraBlocks = [];
+            if (dictCtx.enabledGenreNames?.length) {
+              extraBlocks.push(`Thể loại truyện: ${dictCtx.enabledGenreNames.join(', ')}. Hãy dịch đúng văn phong, xưng hô và thuật ngữ đặc trưng của thể loại này.`);
+            }
             if (matchedNouns.length) extraBlocks.push(`BẮT BUỘC dùng đúng Tên riêng:\n${matchedNouns.join('\n')}`);
             if (matchedPhrases.length) extraBlocks.push(`Cụm từ ưu tiên:\n${matchedPhrases.join('\n')}`);
             if (matchedPronouns.length) extraBlocks.push(`Cặp xưng hô cố định:\n${matchedPronouns.join('\n')}`);
-            if (matchedGenreTerms.length) extraBlocks.push(`Thuật ngữ thể loại tham khảo:\n${matchedGenreTerms.slice(0, 40).join('\n')}`);
+            if (matchedGenreTerms.length) extraBlocks.push(`Thuật ngữ thể loại (ưu tiên dịch đúng các từ sau):\n${matchedGenreTerms.slice(0, 80).join('\n')}`);
 
             const prompt = `Hãy dịch chính xác từng đoạn văn tiếng Trung trong mảng JSON sau sang tiếng Việt.
 ${toneInstruction}
@@ -2896,13 +3030,34 @@ ${JSON.stringify(slice)}`;
       const BAD_PLACE_START = new Set('这那本该其某大小老新前后左右上下内外主副偏正东西南北各诸众全整一二三四五六七八九十百千万亿自他我你别世天人无有所'.split(''));
 
       // Context boundary characters indicating a Person subject/object slot
-      const PERSON_RIGHT_CTX = new Set('_道说笑问冷微轻低沉淡转皱点摇眼目脸神眉嘴心手身脚一的了也在又还都就便却才刚顿立突果竟居闻听见看望盯哼叹喊喝拍伸抬低闭睁抿'.split(''));
-      const PERSON_LEFT_CTX = new Set('_被把将向对给跟和与让叫望盯看问找见是唤名朝冲替为听闻知觉拉抓拍推扶抱'.split(''));
+      // (Không đưa '_' dấu câu vào đây để phó từ đầu câu như 马上, 于是, 忽然 không bị bắt nhầm)
+      const PERSON_RIGHT_CTX = new Set('道说笑问冷微轻低沉淡转皱点摇眼目脸神眉嘴心手身脚闻听见看望盯哼叹喊喝拍伸抬闭睁抿冲朝'.split(''));
+      const PERSON_LEFT_CTX = new Set('被把将向对给跟和与让叫望盯看问找见唤名朝冲替闻拉抓拍推扶抱师'.split(''));
 
-      // Prebuild set of known generic terms from Genre Packs + Built-in VietPhrase
+      // Hậu tố Chiêu thức / Công pháp / Pháp bảo / Đan dược đặc thù
+      const SKILL_SUFFIXES_2 = new Set([
+        '剑法', '刀法', '掌法', '拳法', '指法', '步法', '身法', '心法', '功法',
+        '剑诀', '刀诀', '口诀', '神通', '秘术', '禁术', '大阵', '剑阵', '杀阵',
+        '宝塔', '神鼎', '神剑', '仙剑', '灵剑', '魔剑', '灵丹', '神丹', '仙丹'
+      ]);
+      const SKILL_SUFFIXES_1 = new Set('诀印斩鼎塔'.split(''));
+      const BAD_SKILL_START = new Set('这那本该其某大小老新前后左右上下内外一二三四五六七八九十百千万亿自他我你别各种诸全整修炼施展运转催动祭出打'.split(''));
+
+      // Prebuild set of known generic terms from Genre Packs + Built-in VietPhrase + common surname-starting words
       const KNOWN_GENERIC_TERMS = (() => {
         const s = new Set([
           '什么', '怎么', '没有', '不是', '这个', '那个', '自己', '他们', '我们', '你们',
+          '马上', '于是', '忽然', '突然', '方才', '刚才', '高声', '低声', '轻声', '大声',
+          '冷笑', '微笑', '轻笑', '大笑', '冷静', '安静', '安稳', '安全', '白光', '金光',
+          '红光', '青光', '黑影', '人影', '身影', '陈旧', '感谢', '多谢', '张开', '张嘴',
+          '张望', '何人', '何事', '何时', '何处', '任何', '许多', '许久', '也许', '或许',
+          '周围', '周遭', '周身', '明白', '明显', '明天', '明年', '成功', '成为', '成长',
+          '万里', '万一', '万分', '马车', '石壁', '石头', '山峰', '山谷', '森林', '林间',
+          '林中', '花草', '水面', '水流', '风声', '风云', '雷声', '雷电', '火焰', '火光',
+          '武功', '武林', '武器', '时间', '时刻', '时候', '关系', '关心', '关键', '强大',
+          '强烈', '强调', '危险', '危机', '颜色', '颜面', '宫殿', '皇宫', '仇恨', '仇人',
+          '祖先', '祖宗', '景色', '风景', '游览', '游玩', '游戏', '权力', '权威', '商量',
+          '商议', '墨水', '墨汁', '常人', '常常', '常见', '常规', '平常', '非常', '正常',
           '大师兄', '二师兄', '小师妹', '外门弟子', '内门弟子', '藏宝阁', '演武场', '储物袋',
           '修真界', '宗门大比', '名门正派', '主角团', '笑面虎', '八卦方位', '下品灵石', '上品灵石',
           '中品灵石', '极品灵石', '太上长老', '护宗大阵', '传音符', '传送阵', '筑基初期', '金丹初期'
@@ -2918,7 +3073,9 @@ ${JSON.stringify(slice)}`;
 
       function isSingleDictWord(word) {
         if (!word) return false;
-        if (KNOWN_GENERIC_TERMS.has(word)) return true;
+        // 1. Loại ngay từ thường có trong từ điển cốt lõi, gói thể loại & 107k từ VietPhrase trên máy
+        if (KNOWN_GENERIC_TERMS.has(word) || OfflineDict.vpCustom.has(word)) return true;
+        // 2. Loại thêm bằng Intl.Segmenter của trình duyệt
         if (state.segmenter) {
           const segs = Array.from(state.segmenter.segment(word));
           if (segs.length === 1) return true;
@@ -2954,8 +3111,7 @@ ${JSON.stringify(slice)}`;
         return '';
       }
 
-      // High-precision, non-blocking, chunked 2-pass Proper Noun Scanner
-      // Capable of scanning 10 chapters in <15ms or an entire 1,686+ chapter novel in ~1.5-3s without freezing UI
+      // High-precision, non-blocking, chunked 2-pass Proper Noun Scanner (Nhân vật, Địa điểm/Tông môn, Chiêu thức/Công pháp/Pháp bảo)
       async function scanProperNounsAdvanced(book, chapterIndices, onProgress = null) {
         if (!book || !chapterIndices || chapterIndices.length === 0) return [];
         const totalChaps = chapterIndices.length;
@@ -2964,13 +3120,15 @@ ${JSON.stringify(slice)}`;
         const minCount = totalChaps <= 5 ? 2 : totalChaps <= 30 ? 3 : totalChaps <= 150 ? 4 : 5;
         const BATCH_SIZE = 45;
 
-        // --- PASS 1: Fast O(1) frequency count over raw Hanzi runs (zero Intl.Segmenter calls in inner loop) ---
-        const rawCounts = new Map(); // word -> count
-        const rawKinds = new Map();  // word -> 'person' | 'place'
+        // --- PASS 1: Fast O(1) frequency count over raw Hanzi runs ---
+        const rawCounts = new Map();    // word -> count
+        const rawKinds = new Map();     // word -> 'person' | 'place' | 'skill'
+        const bracketedSet = new Set(); // Cụm trong 《...》 (công pháp, chiêu thức, bí tịch)
 
-        const bump = (w, kind) => {
+        const bump = (w, kind, fromBracket = false) => {
           rawCounts.set(w, (rawCounts.get(w) || 0) + 1);
-          if (!rawKinds.has(w)) rawKinds.set(w, kind);
+          if (!rawKinds.has(w) || fromBracket) rawKinds.set(w, kind);
+          if (fromBracket) bracketedSet.add(w);
         };
 
         for (let bi = 0; bi < totalChaps; bi += BATCH_SIZE) {
@@ -2979,7 +3137,13 @@ ${JSON.stringify(slice)}`;
             const ch = book.chapters[chapterIndices[k]];
             if (!ch || !ch.paragraphs) continue;
             for (const p of ch.paragraphs) {
-              const runs = p.match(/[\u4e00-\u9fff]{2,}/g);
+              // 0. Quét trực tiếp cụm trong ngoặc sách 《...》 (công pháp, chiêu thức, bí tịch)
+              const bookQuotes = p.matchAll(/《([一-鿿]{2,8})》/g);
+              for (const m of bookQuotes) {
+                bump(m[1], 'skill', true);
+              }
+
+              const runs = p.match(/[一-鿿]{2,}/g);
               if (!runs) continue;
               for (const s of runs) {
                 const L = s.length;
@@ -3032,6 +3196,37 @@ ${JSON.stringify(slice)}`;
                       }
                     }
                   }
+
+                  // D. Skill / Technique / Artifact with 2-char suffix (3-5 chars)
+                  if (i >= 2 && i + 1 < L) {
+                    const suf2 = s.slice(i, i + 2);
+                    if (SKILL_SUFFIXES_2.has(suf2)) {
+                      const a1 = s[i - 2], a2 = s[i - 1];
+                      if (!BAD_SKILL_START.has(a1) && !BAD_GIVEN_CHARS.has(a1) && !BAD_GIVEN_CHARS.has(a2)) {
+                        bump(a1 + a2 + suf2, 'skill');
+                        if (i >= 3) {
+                          const a0 = s[i - 3];
+                          if (!BAD_SKILL_START.has(a0) && !BAD_GIVEN_CHARS.has(a0)) {
+                            bump(a0 + a1 + a2 + suf2, 'skill');
+                          }
+                        }
+                      }
+                    }
+                  }
+
+                  // E. Skill / Artifact with distinctive 1-char suffix (3-4 chars: ...诀/印/斩/鼎/塔)
+                  if (i >= 2 && SKILL_SUFFIXES_1.has(c1)) {
+                    const a1 = s[i - 2], a2 = s[i - 1];
+                    if (!BAD_SKILL_START.has(a1) && !BAD_GIVEN_CHARS.has(a1) && !BAD_GIVEN_CHARS.has(a2)) {
+                      bump(a1 + a2 + c1, 'skill');
+                      if (i >= 3) {
+                        const a0 = s[i - 3];
+                        if (!BAD_SKILL_START.has(a0) && !BAD_GIVEN_CHARS.has(a0)) {
+                          bump(a0 + a1 + a2 + c1, 'skill');
+                        }
+                      }
+                    }
+                  }
                 }
               }
             }
@@ -3043,33 +3238,37 @@ ${JSON.stringify(slice)}`;
           }
         }
 
-        // --- GATE 1: Filter candidates by minCount & dictionary word check (only runs on survivors) ---
-        const prelim = new Map(); // word -> { word, kind, count, seen, ctxHits, left: Map, right: Map }
+        // --- GATE 1: Filter candidates by minCount & dictionary word check (VietPhrase + Intl.Segmenter) ---
+        const prelim = new Map();
         for (const [w, count] of rawCounts.entries()) {
-          if (count < minCount) continue;
+          const isBracketed = bracketedSet.has(w);
           const kind = rawKinds.get(w);
           const chars = Array.from(w);
 
-          // Reject known dictionary words via Intl.Segmenter & OfflineDict/GenrePacks
-          if (isSingleDictWord(w)) continue;
+          // Cụm trong 《...》 xuất hiện 1 lần vẫn giữ
+          if (!isBracketed && count < minCount) continue;
 
-          // For 3-char person names, reject if first 2 chars form a common 2-char word (e.g. 高声+X, 白衣+X, 张开+X)
-          if (kind === 'person' && chars.length === 3 && !COMPOUND_SURNAMES.has(w.slice(0, 2))) {
-            const head2 = w.slice(0, 2);
-            const tail2 = w.slice(1, 3);
-            if (AMBIGUOUS_SURNAMES.has(chars[0]) && isSingleDictWord(head2)) continue;
-            if (BAD_TAIL_BIGRAMS.has(tail2)) continue;
-            // Also reject if tail2 is a known common verb/modifier and head is ambiguous
-            if (AMBIGUOUS_SURNAMES.has(chars[0]) && OfflineDict.vpCommonBuiltin.has(tail2)) continue;
+          if (!isBracketed) {
+            // Loại ngay từ thường có trong VietPhrase / gói thể loại / Intl.Segmenter
+            if (isSingleDictWord(w)) continue;
+
+            // Với ứng viên tên người 3 chữ (không phải họ kép): chặn nếu 2 chữ đầu hoặc cuối là từ thường
+            if (kind === 'person' && chars.length === 3 && !COMPOUND_SURNAMES.has(w.slice(0, 2))) {
+              const head2 = w.slice(0, 2);
+              const tail2 = w.slice(1, 3);
+              if (BAD_TAIL_BIGRAMS.has(tail2)) continue;
+              if (AMBIGUOUS_SURNAMES.has(chars[0]) && isSingleDictWord(head2)) continue;
+              if (AMBIGUOUS_SURNAMES.has(chars[0]) && (OfflineDict.vpCommonBuiltin.has(tail2) || OfflineDict.vpCustom.has(tail2))) continue;
+            }
+
+            // Với địa danh / chiêu thức: chặn nếu phần tiền tố là từ ghép thường
+            if (kind === 'place' || kind === 'skill') {
+              const pre = w.slice(0, -1);
+              if (BAD_TAIL_BIGRAMS.has(pre) || OfflineDict.vpCommonBuiltin.has(pre)) continue;
+            }
           }
 
-          // For place names, reject if prefix is a known generic modifier phrase (e.g. 整个宗, 这座城)
-          if (kind === 'place') {
-            const pre = w.slice(0, -1);
-            if (BAD_TAIL_BIGRAMS.has(pre) || OfflineDict.vpCommonBuiltin.has(pre)) continue;
-          }
-
-          prelim.set(w, { word: w, kind, count, seen: 0, ctxHits: 0, left: new Map(), right: new Map() });
+          prelim.set(w, { word: w, kind, count, isBracketed, seen: 0, ctxHits: 0, left: new Map(), right: new Map() });
         }
 
         if (prelim.size === 0) return [];
@@ -3082,12 +3281,12 @@ ${JSON.stringify(slice)}`;
             const ch = book.chapters[chapterIndices[k]];
             if (!ch || !ch.paragraphs) continue;
             for (const p of ch.paragraphs) {
-              const runs = p.match(/[\u4e00-\u9fff]{2,}/g);
+              const runs = p.match(/[一-鿿]{2,}/g);
               if (!runs) continue;
               for (const s of runs) {
                 const L = s.length;
                 for (let i = 0; i < L; i++) {
-                  const maxLen = Math.min(4, L - i);
+                  const maxLen = Math.min(8, L - i);
                   for (let len = 2; len <= maxLen; len++) {
                     const sub = s.slice(i, i + len);
                     const st = prelim.get(sub);
@@ -3115,49 +3314,45 @@ ${JSON.stringify(slice)}`;
         // --- GATE 2: Boundary dominance & context quality filtering ---
         const scored = [];
         for (const st of prelim.values()) {
-          if (st.seen === 0) continue;
+          if (st.seen === 0 && !st.isBracketed) continue;
 
-          // Compute max dominance of any single Hanzi character (excluding punctuation '_')
-          let maxLeftHanzi = 0;
-          for (const [ch, cnt] of st.left.entries()) {
-            if (ch !== '_' && cnt > maxLeftHanzi) maxLeftHanzi = cnt;
+          if (!st.isBracketed) {
+            let maxLeftHanzi = 0;
+            for (const [ch, cnt] of st.left.entries()) {
+              if (ch !== '_' && cnt > maxLeftHanzi) maxLeftHanzi = cnt;
+            }
+            let maxRightHanzi = 0;
+            for (const [ch, cnt] of st.right.entries()) {
+              if (ch !== '_' && cnt > maxRightHanzi) maxRightHanzi = cnt;
+            }
+
+            // Prune prefix/suffix fragments (e.g. 叶灵 inside 叶灵泷, 林逸 inside 谢林逸)
+            if (maxLeftHanzi / st.seen >= 0.62 || maxRightHanzi / st.seen >= 0.62) continue;
+
+            const ctxRatio = st.ctxHits / st.seen;
+            const chars = Array.from(st.word);
+
+            // 2-char person names must have real verb/subject context (no longer inflated by punctuation)
+            if (st.kind === 'person' && chars.length === 2) {
+              const requiredCtx = AMBIGUOUS_SURNAMES.has(chars[0]) ? 0.35 : 0.22;
+              if (ctxRatio < requiredCtx) continue;
+              if (st.left.size < 2 && st.right.size < 2) continue;
+            }
+
+            if (st.kind === 'person' && chars.length === 3 && AMBIGUOUS_SURNAMES.has(chars[0])) {
+              if (ctxRatio < 0.15) continue;
+            }
+
+            const lenBonus = chars.length >= 3 ? 1.45 : 1.0;
+            const diversity = Math.min(1, (st.left.size + st.right.size) / 10);
+            const score = st.count * lenBonus * (0.65 + ctxRatio * 0.6 + diversity * 0.35);
+            scored.push({ zh: st.word, count: st.count, kind: st.kind, ctxRatio, score });
+          } else {
+            scored.push({ zh: st.word, count: st.count, kind: 'skill', ctxRatio: 1, score: st.count * 2 + 10 });
           }
-          let maxRightHanzi = 0;
-          for (const [ch, cnt] of st.right.entries()) {
-            if (ch !== '_' && cnt > maxRightHanzi) maxRightHanzi = cnt;
-          }
-
-          const leftDom = maxLeftHanzi / st.seen;
-          const rightDom = maxRightHanzi / st.seen;
-
-          // Prune prefix/suffix fragments (e.g. 叶灵 inside 叶灵泷, 林逸 inside 谢林逸)
-          if (leftDom >= 0.62 || rightDom >= 0.62) continue;
-
-          const ctxRatio = st.ctxHits / st.seen;
-          const chars = Array.from(st.word);
-
-          // 2-char names must have clear person-context evidence
-          if (st.kind === 'person' && chars.length === 2) {
-            const requiredCtx = AMBIGUOUS_SURNAMES.has(chars[0]) ? 0.55 : 0.40;
-            if (ctxRatio < requiredCtx) continue;
-            // Require at least 2 distinct boundary environments so fixed idioms don't sneak through
-            if (st.left.size < 2 && st.right.size < 2) continue;
-          }
-
-          // 3-char names with ambiguous surname also need modest context evidence
-          if (st.kind === 'person' && chars.length === 3 && AMBIGUOUS_SURNAMES.has(chars[0])) {
-            if (ctxRatio < 0.30) continue;
-          }
-
-          // Score favors: 3-4 char full names & sects, high frequency, strong context, diverse boundaries
-          const lenBonus = chars.length >= 3 ? 1.45 : 1.0;
-          const diversity = Math.min(1, (st.left.size + st.right.size) / 10);
-          const score = st.count * lenBonus * (0.65 + ctxRatio * 0.6 + diversity * 0.35);
-
-          scored.push({ zh: st.word, count: st.count, kind: st.kind, ctxRatio, score });
         }
 
-        // --- GATE 3: Substring consolidation (drop 2-char sub-names absorbed by a stronger 3-4 char name) ---
+        // --- GATE 3: Substring consolidation ---
         scored.sort((a, b) => b.score - a.score);
         const kept = [];
         const keptLong = scored.filter(x => Array.from(x.zh).length >= 3);
@@ -3168,7 +3363,6 @@ ${JSON.stringify(slice)}`;
             const absorbed = keptLong.some(lg => lg.zh.includes(item.zh) && lg.count >= item.count * 0.55);
             if (absorbed) continue;
           } else {
-            // Avoid 4-char accidental extension of a much stronger 3-char name (e.g. 叶灵泷微 vs 叶灵泷)
             const overExtended = kept.some(sh =>
               Array.from(sh.zh).length >= 3 &&
               item.zh.includes(sh.zh) &&
@@ -3183,7 +3377,6 @@ ${JSON.stringify(slice)}`;
         if (onProgress) onProgress(100, 'Hoàn tất!');
         return kept.sort((a, b) => b.count - a.count);
       }
-
       // Rolling look-ahead scan: scans current chapter + upcoming chapters up to scanAheadCount (default 10)
       async function autoScanAheadForChapter(book, curIdx) {
         ensureBookDictFields(book);
@@ -3941,8 +4134,9 @@ ${JSON.stringify(slice)}`;
             sample: findSampleSentenceInBook(book.chapters, item.zh)
           }));
 
-          const prompt = `Đây là danh sách ứng viên Tên riêng (nhân vật, biệt danh, tông môn, địa danh, pháp bảo) được quét tự động từ truyện "${book.title}".
-Hãy lọc bỏ TẤT CẢ các từ không phải tên riêng (từ thông thường, động từ, danh từ chung, cụm cắt nhầm) và chuẩn hóa âm Hán-Việt viết hoa chữ cái đầu cho những tên riêng ĐÚNG.
+          const prompt = `Đây là danh sách ứng viên Tên riêng được quét tự động từ truyện "${book.title}".
+Chỉ GIỮ LẠI: (1) Tên nhân vật / biệt danh, (2) Địa điểm / tông môn / thế lực / bí cảnh, (3) Tên chiêu thức / công pháp / pháp bảo / đan dược đặc thù.
+LOẠI BỎ toàn bộ phó từ, động từ, danh từ chung, cụm cắt nhầm (như 马上, 于是, 忽然, 突然, 长剑, 弟子, 灵石, 师兄...) và chuẩn hóa âm Hán-Việt viết hoa chữ cái đầu cho những tên riêng ĐÚNG.
 
 Trả về DUY NHẤT JSON hợp lệ dạng:
 {
@@ -4018,7 +4212,7 @@ ${JSON.stringify(topList)}`;
           sample = sample.slice(0, 6000);
 
           const prompt = `Phân tích đoạn truyện tiếng Trung sau để lập Sổ tay dịch thuật gồm:
-1. "properNouns": tên nhân vật, biệt danh, tông môn, địa danh, pháp bảo đặc thù kèm tên Hán-Việt viết hoa chữ cái đầu.
+1. "properNouns": CHỈ trích xuất tên riêng thật sự gồm: tên nhân vật/biệt danh, địa điểm/tông môn/thế lực, tên chiêu thức/công pháp/pháp bảo/đan dược đặc thù kèm âm Hán-Việt viết hoa chữ cái đầu. TUYỆT ĐỐI KHÔNG đưa phó từ, động từ, danh từ chung (như 马上, 于是, 忽然, 弟子, 长剑, 灵石...).
 2. "pronouns": các cặp xưng hô xuất hiện giữa nhân vật nói và nghe (dùng chữ Hán ở speaker/listener).
 
 Trả về DUY NHẤT JSON hợp lệ dạng:
@@ -4733,6 +4927,7 @@ Trình bày rõ ràng đúng 4 gạch đầu dòng (không dài dòng):
             await renderCurrentChapter(false);
           });
         });
+        $('sync-github-dict-btn')?.addEventListener('click', () => syncDictionariesFromGitHub(true));
         $('import-dict-txt-input').addEventListener('change', (e) => {
           const f = e.target.files?.[0];
           if (f) handleCustomDictImport(f);
